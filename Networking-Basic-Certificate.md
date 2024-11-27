@@ -1,0 +1,2 @@
+Certificate of Networking Basics by CISCO Networking Academy
+[Networking_Basics_Badge20240629-7-3ghuk4.pdf](https://github.com/user-attachments/files/17933801/Networking_Basics_Badge20240629-7-3ghuk4.pdf)
